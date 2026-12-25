@@ -1,0 +1,22 @@
+.venv/
+.env*
+!.env.example
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.vscode/
+.idea/
+.aws/
+.agents/
+.codex/
+.DS_Store
+*.zip
+# Local meal plans, history, account exports and shopping backups
+*.json
+*.csv
+
+.tools/
+/life
+
+/shopping-estimate.html
